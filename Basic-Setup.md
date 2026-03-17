@@ -1,5 +1,10 @@
 ## First Steps (Windows)
-1. Download the latest release from: <https://github.com/PsiPab/ED-AFK-Monitor/releases>
+1. Download `afk_monitor_standalone_vXXXXXX.7z` from <https://github.com/PsiPab/ED-AFK-Monitor/releases>
+2. Extract the entire contents of the .7z file to a new folder on your PC
+3. Copy `afk_monitor.example.toml` and rename the copy to `afk_monitor.toml`
+4. Run `afk_monitor.exe` and it will read and monitor your latest journal file
+
+For setting up logging to Discord, read on...
 
 ### Basic webhook setup
 1. Make your own Discord server (if you don't have one yet)
