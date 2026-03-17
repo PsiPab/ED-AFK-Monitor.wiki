@@ -2,9 +2,10 @@
 1. Download `afk_monitor_standalone_vXXXXXX.7z` from <https://github.com/PsiPab/ED-AFK-Monitor/releases>
 2. Extract the entire contents of the .7z file to a new folder on your PC
 3. Copy `afk_monitor.example.toml` and rename the copy to `afk_monitor.toml`
-4. Run `afk_monitor.exe` and it will read and monitor your latest journal file
+4. Run `afk_monitor.exe` and it will read/monitor your latest journal file
+> To monitor a journal other than the most recent, create a shortcut to `afk_monitor.exe` and add `--fileselect` after the target in the shortcut properties. Launching EDAM with this shortcut will present a list of recent journals to chose from.
 
-The next section covers setting up (optional) logging output to Discord.
+The next section covers setting up logging output to Discord (optional).
 
 ### Basic Discord (webhook) setup
 1. Make your own Discord server (if you don't have one yet)
