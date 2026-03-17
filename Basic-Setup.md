@@ -20,3 +20,6 @@ The next section covers setting up logging output to Discord (optional).
 2. Copy the number given into `afk_monitor.toml`, replacing the 0 in `UserID = 0`
 3. See the section `LogLevels` in the config to configure what does/doesn't get sent to Discord and which messages will ping you
 4. Save `afk_monitor.toml` and (re)start AFK Monitor
+
+### Further configuration
+The config file (`afk_monitor.toml`) features many different options that affect the operation and output of EDAM. Every setting is documented in the config itself, so if you're looking to see what else it can do it's worth a look through.
