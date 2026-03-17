@@ -4,9 +4,9 @@
 3. Copy `afk_monitor.example.toml` and rename the copy to `afk_monitor.toml`
 4. Run `afk_monitor.exe` and it will read and monitor your latest journal file
 
-For setting up logging to Discord, read on...
+The next section covers setting up (optional) logging output to Discord.
 
-### Basic webhook setup
+### Basic Discord (webhook) setup
 1. Make your own Discord server (if you don't have one yet)
 2. Make a new channel (server menu > Create channel)
 3. Edit channel > Integrations > Create Webhook
