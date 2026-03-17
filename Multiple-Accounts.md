@@ -2,7 +2,7 @@
 AFK Monitor offers a range of features to support running with multiple accounts on one PC. Pick your preferred option below.
 
 ## 1. Commander name in logs
-Set `Discord` > `PrependCmdrName` to `true` to add the current commander name to the start of all messages logged to Discord. This option is suitable if you want a simple setup with a single channel and to run multiple accounts with no further effort.
+Edit `afk_monitor.toml` and set `Discord` > `PrependCmdrName` to `true` to add the current commander name to the start of all messages logged to Discord. This option is suitable if you want a simple setup with a single channel and to differentiate between multiple accounts with no further effort.
 
 ## 2. Forum channel with commander names
 To use a forum channel and start a new thread for each session, setup a forum channel on your Discord server, copy the webhook into the EDAM config as usual and then set `ForumChannel` to `true` in `afk_monitor.toml`. Finally, set `ThreadCmdrNames` to `true` to add the current commander name to the start of every thread title.
