@@ -1,3 +1,6 @@
+## First Steps (Windows)
+1. Download the latest release from: <https://github.com/PsiPab/ED-AFK-Monitor/releases>
+
 ### Basic webhook setup
 1. Make your own Discord server (if you don't have one yet)
 2. Make a new channel (server menu > Create channel)
