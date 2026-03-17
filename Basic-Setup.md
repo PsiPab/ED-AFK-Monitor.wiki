@@ -11,7 +11,7 @@ The next section covers setting up (optional) logging output to Discord.
 2. Make a new channel (server menu > Create channel)
 3. Edit channel > Integrations > Create Webhook
 4. Select the new webhook > Copy Webhook URL
-5. Paste the full URL into `afk_monitor.toml` in between the quotes in `WebhookURL = ''` in the `Discord` section
+5. Open `afk_monitor.toml` in a text editor (e.g. Notepad) and paste the full Webhook URL in between the quotes in `WebhookURL = ''` in the `Discord` section
 6. Save `afk_monitor.toml` and (re)start AFK Monitor
 
 ### Getting pings/customising logs
