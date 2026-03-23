@@ -1,6 +1,8 @@
 # Multiple Accounts/Commanders
 AFK Monitor offers a range of features to support running with multiple accounts on one PC. Pick your preferred option below.
 
+> ⚠️ Fdev have explicitly stated that winging up with alt accounts is not permitted and is a bannable offense. If you don't want to risk your accounts it's strongly recommended to not have them interact together in any way.
+
 ## 1. Commander name in logs
 Edit `afk_monitor.toml` and set `Discord` > `PrependCmdrName` to `true` to add the current commander name to the start of all messages logged to Discord. This option is suitable if you want a simple setup with a single channel and to differentiate between multiple accounts with no further effort.
 
@@ -19,6 +21,8 @@ LogLevels.ScanHard = 1
 Adding the above section to `afk_monitor.toml` would send logs for a commander named `MY OTHER COMMANDER` to the specified webhook, and also set log level for hard scans to 1. Almost every setting in the config can be configured per-commander this way.
 
 > **Note:** Commander names are case-sensitive and the profile name must match the commander name exactly. Names with spaces must be encased in double quotes as per the example above.
+
+## Running the game & AFK Monitor
 
 By default AFK Monitor locks on to the most recent journal file it finds. So to run multiple accounts the standard procedure would be to run the game, then run the monitor and repeat for each account (note: loading into the game at least once is required for auto profile selection, main menu is not enough).
 
